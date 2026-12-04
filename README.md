@@ -297,3 +297,7 @@ How we access it:
 ## License
 
 Apache License 2.0. See [LICENSE](LICENSE).
+
+---
+
+Built by [Egytronic](https://egytronic.pages.dev/) — Youssef Khamis Ibrahim
