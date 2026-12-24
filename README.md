@@ -1,5 +1,7 @@
 # LAVA
 
+<p align="center"><img src="brand/banner.svg" alt="LAVA - a research assistant that cites" width="100%"></p>
+
 LAVA answers research questions about microgravity combustion. You ask how fire behaves
 without gravity and it replies from NASA's published work, with a citation behind each
 claim. We built it for the "Flame in Freefall" challenge at NASA Space Apps 2026, whose
